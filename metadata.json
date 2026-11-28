@@ -1,0 +1,8 @@
+{
+  "name": "INEOS Grenadier Station Wagon México",
+  "description": "Landing page de conversión para INEOS Grenadier Station Wagon: diseño minimalista en Montserrat, comparativa Fieldmaster vs Trialmaster y agenda de prueba de manejo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
